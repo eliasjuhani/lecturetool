@@ -1,0 +1,12 @@
+faster-whisper>=1.2.1
+yt-dlp
+openai
+playwright
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+paramiko
+fastapi
+uvicorn
+pypdf
+pypdfium2
+pillow

@@ -1,0 +1,21 @@
+# Settings and login
+.env
+cookies.txt
+.browser/
+.published.json
+.known_hosts
+
+# Your data: the queue, recordings, transcripts and pages
+queue.db
+queue.db-wal
+queue.db-shm
+runs/
+lectures/
+logs/
+last_reply.txt
+/*.pdf
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/

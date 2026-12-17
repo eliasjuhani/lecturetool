@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest
+httpx
+jsonschema
+matplotlib          # the browser MATLAB's plotting, in its tests
